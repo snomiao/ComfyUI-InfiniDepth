@@ -2,6 +2,8 @@
 
 ComfyUI custom nodes for [InfiniDepth](https://github.com/YvanYin/InfiniDepth) — arbitrary-resolution monocular depth estimation (CVPR 2026).
 
+![ComfyUI InfiniDepth Workflow](docs/screenshot.png)
+
 ## Nodes
 
 | Node | Description |
